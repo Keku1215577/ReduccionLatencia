@@ -1,0 +1,14 @@
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.AssemblyInfoInputs.cache
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.AssemblyInfo.cs
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.csproj.CoreCompileInputs.cache
+C:\Users\juans\Downloads\ReduccionLatencia\bin\Debug\net8.0\ReduccionLatencia.exe
+C:\Users\juans\Downloads\ReduccionLatencia\bin\Debug\net8.0\ReduccionLatencia.deps.json
+C:\Users\juans\Downloads\ReduccionLatencia\bin\Debug\net8.0\ReduccionLatencia.runtimeconfig.json
+C:\Users\juans\Downloads\ReduccionLatencia\bin\Debug\net8.0\ReduccionLatencia.dll
+C:\Users\juans\Downloads\ReduccionLatencia\bin\Debug\net8.0\ReduccionLatencia.pdb
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.dll
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\refint\ReduccionLatencia.dll
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.pdb
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ReduccionLatencia.genruntimeconfig.cache
+C:\Users\juans\Downloads\ReduccionLatencia\obj\Debug\net8.0\ref\ReduccionLatencia.dll
